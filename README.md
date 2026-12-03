@@ -28,7 +28,7 @@ Place the C-MAPSS text files in `data/raw/CMAPSS/` (`train_FD001.txt`, `test_FD0
 
 ## Quick start (Colab)
 ```bash
-!git clone https://github.com/<your-username>/FedKG-Maint.git
+!git clone https://github.com/ahmedashrafmm/FedKG-Maint.git
 %cd FedKG-Maint
 !pip install -r requirements.txt
 !python scripts/train_federated.py --mode centralized
